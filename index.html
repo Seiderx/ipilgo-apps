@@ -70,12 +70,54 @@
   <div class="wrap">
     <h2>How to install</h2>
     <p class="lede">IpilGo is installed straight from this website instead of the Play Store, so Android asks two extra questions. Both are normal.</p>
-    <ol class="steps">
-      <li><b>Tap Download APK</b><span>Or scan the QR code with your phone camera.</span></li>
-      <li><b>Open the downloaded file</b><span>Find it in your notifications or the Downloads folder.</span></li>
-      <li><b>Allow installing</b><span>Android asks "Allow from this source?" Tap Allow.</span></li>
-      <li><b>Install anyway</b><span>Play Protect may say "Unrecognized app." Tap Install anyway.</span></li>
-    </ol>
+    <div class="install-grid">
+      <!-- Animated demo: four phone screens play in a loop, in step with the list. CSS only. -->
+      <div class="phone" role="img" aria-label="Demo: download the APK, open it, allow installing, then install anyway.">
+        <div class="screen">
+          <div class="scene" style="--d:0s">
+            <div class="bar">ipilgo.com</div>
+            <div class="pg">
+              <div class="pg-title">For Tourists</div>
+              <div class="pg-btn">Download APK</div>
+              <div class="dl"><span>IpilGo-Tourist.apk</span><i></i></div>
+            </div>
+            <span class="tap" style="left:96px;top:118px"></span>
+          </div>
+          <div class="scene" style="--d:3s">
+            <div class="shade">
+              <div class="note-card">
+                <b>Download complete</b>
+                <span>IpilGo-Tourist.apk · Tap to open</span>
+              </div>
+            </div>
+            <span class="tap" style="left:86px;top:52px"></span>
+          </div>
+          <div class="scene dim" style="--d:6s">
+            <div class="dialog">
+              <b>Allow from this source?</b>
+              <span>Your phone will let this browser install apps.</span>
+              <div class="toggle"><span>Allow from this source</span><i></i></div>
+              <div class="dlg-btns"><span>Cancel</span><span class="on">Allow</span></div>
+            </div>
+            <span class="tap" style="left:150px;top:262px"></span>
+          </div>
+          <div class="scene dim" style="--d:9s">
+            <div class="dialog">
+              <b>Unrecognized app</b>
+              <span>Play Protect doesn't know this app yet.</span>
+              <div class="dlg-col"><span>Don't install</span><span class="on">Install anyway</span></div>
+            </div>
+            <span class="tap" style="left:92px;top:248px"></span>
+          </div>
+        </div>
+      </div>
+      <ol class="steps live">
+        <li style="--d:0s"><b>Tap Download APK</b><span>Or scan the QR code with your phone camera.</span></li>
+        <li style="--d:3s"><b>Open the downloaded file</b><span>Find it in your notifications or the Downloads folder.</span></li>
+        <li style="--d:6s"><b>Allow installing</b><span>Android asks "Allow from this source?" Tap Allow.</span></li>
+        <li style="--d:9s"><b>Install anyway</b><span>Play Protect may say "Unrecognized app." Tap Install anyway.</span></li>
+      </ol>
+    </div>
   </div>
 </section>
 

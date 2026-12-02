@@ -55,6 +55,45 @@ header.site nav a:hover{color:var(--red);}
 .steps li::before{content:counter(s);display:block;font:600 30px var(--display);color:var(--red);}
 .steps b{display:block;font-weight:600;}
 .steps span{font-size:14.5px;color:var(--muted);}
+/* How to install: animated phone demo beside the steps (12 s loop, 3 s per step). */
+.install-grid{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:center;}
+.phone{width:250px;height:500px;border-radius:38px;background:var(--text);padding:11px;box-shadow:0 18px 40px rgba(20,38,44,.25);}
+.screen{position:relative;height:100%;border-radius:28px;background:#F4F1EA;overflow:hidden;font-size:12px;}
+.scene{position:absolute;inset:0;opacity:0;animation:scene 12s infinite;animation-delay:var(--d);}
+.scene.dim{background:rgba(20,38,44,.45);}
+.bar{background:#fff;margin:14px 12px 0;padding:7px 10px;border-radius:16px;color:var(--muted);font-size:11px;}
+.pg{margin:12px;background:#fff;border-radius:14px;padding:14px;}
+.pg-title{font:600 15px var(--display);margin-bottom:10px;}
+.pg-btn{background:var(--teal);color:#fff;text-align:center;font-weight:600;padding:9px;border-radius:9px;}
+.dl{margin-top:14px;display:flex;flex-direction:column;gap:6px;color:var(--muted);font-size:11px;}
+.dl i{display:block;height:5px;border-radius:3px;background:var(--line);overflow:hidden;position:relative;}
+.dl i::after{content:'';position:absolute;inset:0;background:var(--teal);transform-origin:left;animation:fill 12s infinite;animation-delay:var(--d);}
+.shade{background:#1E2F35;padding:16px 10px 30px;}
+.note-card{background:#fff;border-radius:14px;padding:11px 12px;display:flex;flex-direction:column;gap:2px;}
+.note-card span{color:var(--muted);font-size:11px;}
+.dialog{position:absolute;left:14px;right:14px;top:150px;background:#fff;border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:8px;}
+.dialog b{font-size:14px;}
+.dialog>span{color:var(--muted);font-size:11px;}
+.toggle{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;padding:6px 0;}
+.toggle i{width:30px;height:17px;border-radius:9px;background:var(--teal);position:relative;}
+.toggle i::after{content:'';position:absolute;right:2px;top:2px;width:13px;height:13px;border-radius:50%;background:#fff;}
+.dlg-btns{display:flex;justify-content:flex-end;gap:18px;font-weight:600;color:var(--muted);}
+.dlg-col{display:flex;flex-direction:column;gap:10px;font-weight:600;color:var(--muted);margin-top:4px;}
+.on{color:var(--teal);}
+.tap{position:absolute;width:34px;height:34px;border-radius:50%;background:rgba(163,30,39,.35);border:2px solid var(--red);opacity:0;animation:tap 12s infinite;animation-delay:var(--d);}
+@keyframes scene{0%{opacity:0}2%{opacity:1}23%{opacity:1}25%{opacity:0}100%{opacity:0}}
+@keyframes tap{0%,12%{opacity:0;transform:scale(.5)}14%{opacity:1;transform:scale(1)}18%{opacity:0;transform:scale(1.5)}100%{opacity:0}}
+@keyframes fill{0%,14%{transform:scaleX(0)}23%{transform:scaleX(1)}100%{transform:scaleX(1)}}
+.steps.live{grid-template-columns:1fr;gap:10px;}
+.steps.live li{padding:12px 16px;border-radius:14px;animation:step 12s infinite;animation-delay:var(--d);}
+.steps.live li::before{display:inline;font-size:22px;margin-right:10px;}
+.steps.live b{display:inline;}
+.steps.live span{display:block;margin-top:2px;}
+@keyframes step{0%,23%{background:var(--surface);box-shadow:0 0 0 1.5px var(--teal)}25%,100%{background:transparent;box-shadow:0 0 0 0 transparent}}
+@media (prefers-reduced-motion:reduce){
+  .scene,.tap,.dl i::after,.steps.live li{animation:none;}
+  .scene:first-child{opacity:1;}
+}
 details{border-top:1px solid var(--line);padding:13px 0;}
 summary{cursor:pointer;font-weight:600;}
 details p{color:var(--muted);margin-top:6px;font-size:15px;max-width:70ch;}
@@ -78,6 +117,8 @@ footer.site .links{display:flex;gap:18px;}
   .hero h1{font-size:46px;}
   .collage{height:300px;}
   .steps{grid-template-columns:1fr 1fr;}
+  .install-grid{grid-template-columns:1fr;justify-items:center;gap:24px;}
+  .steps.live{width:100%;}
 }
 @media (max-width:480px){
   header.site nav{gap:10px;}
