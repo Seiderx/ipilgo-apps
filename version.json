@@ -1,14 +1,14 @@
 {
   "tourist": {
-    "version": "1.9.1",
+    "version": "1.9.2",
     "url": "https://github.com/Seiderx/ipilgo-apps/releases/latest/download/IpilGo-Tourist.apk",
-    "notes": "Town events on Home with a Remind me button and Add to my trip. Trips now show one day at a time with day tabs, a Saved tab for your hearted places, and they open even with no internet. Paying by GCash is now step by step. The heart turns red when you save a place.",
+    "notes": "Pay the 50% down payment by GCash QR and upload your receipt; IpilGo checks it for you. Trip planner picks a start date on a calendar and prefers hotels. Hotels show their room types and prices. Tap a photo to zoom. Smarter chat answers about Ipil places.",
     "required": false
   },
   "owner": {
-    "version": "1.9.1",
+    "version": "1.9.2",
     "url": "https://github.com/Seiderx/ipilgo-apps/releases/latest/download/IpilGo-Owner.apk",
-    "notes": "Bookings and payments update as soon as you come back to the app, so Received and Not received show right away. Smaller Google sign-in button.",
+    "notes": "New sign up: send your valid ID, IpilGo checks it before the admin approves. Services are simpler: down payment is always 50%. Hotels can list room types. Bookings show the tourist's photo and username.",
     "required": false
   }
 }
